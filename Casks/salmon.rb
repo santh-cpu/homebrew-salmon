@@ -8,6 +8,9 @@ cask "salmon" do
   desc "Offline terminal guitar tuner with real-time mic input"
   homepage "https://github.com/santh-cpu/salmon"
 
+  depends_on formula: "portaudio"
+  depends_on formula: "fftw"
+
   app "Salmon.app"
 
   postflight do
